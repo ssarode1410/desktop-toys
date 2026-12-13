@@ -1,7 +1,5 @@
 <div align="center">
 
-<div align="center">
-
 # Desktop Toys
 
 **A 60 FPS cross-platform suite of 10 interactive desktop sandboxes for Windows 11 and Linux Mint.**
