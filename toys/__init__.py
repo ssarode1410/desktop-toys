@@ -6,6 +6,8 @@ from toys.glitch import DesktopGlitch
 from toys.ants import DesktopAnts
 from toys.wrecking_ball import DesktopWreckingBall
 from toys.rain import DesktopRain
+from toys.fireworks import DesktopFireworks
+from toys.fluid import DesktopFluid
 
 TOY_CLASSES = [
     DesktopDestroyer,
@@ -16,4 +18,6 @@ TOY_CLASSES = [
     DesktopAnts,
     DesktopWreckingBall,
     DesktopRain,
+    DesktopFireworks,
+    DesktopFluid,
 ]
