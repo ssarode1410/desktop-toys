@@ -1,15 +1,17 @@
 <div align="center">
 
+<div align="center">
+
 # Desktop Toys
 
-**A 60 FPS cross-platform suite of 8 interactive desktop sandboxes for Windows 11 and Linux Mint.**
+**A 60 FPS cross-platform suite of 10 interactive desktop sandboxes for Windows 11 and Linux Mint.**
 
 [![Latest Release](https://img.shields.io/github/v/release/ssarode1410/desktop-toys?style=flat-square&color=8fa89b)](https://github.com/ssarode1410/desktop-toys/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2011%20%7C%20Linux%20Mint-6b8e9b?style=flat-square)](https://github.com/ssarode1410/desktop-toys/releases/latest)
 [![Python](https://img.shields.io/badge/python-3.10%2B-c9a86a?style=flat-square)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-a08fb2?style=flat-square)](LICENSE)
 
-[Download Portables](https://github.com/ssarode1410/desktop-toys/releases/latest) • [Included Toys](#included-toys) • [Controls](#global-controls) • [Run from Source](#run-from-source)
+[itch.io](https://sshantanuss.itch.io/desktop-toys) • [Download Portables](https://github.com/ssarode1410/desktop-toys/releases/latest) • [Included Toys](#included-toys) • [Controls](#global-controls) • [Run from Source](#run-from-source)
 
 </div>
 
@@ -21,9 +23,9 @@
 
 ### Key Features
 
-- **8 Distinct Sandboxes:** Switch instantly between classic destruction, falling-sand chemistry, ragdoll physics, desktop pets, glitch shaders, ant swarms, wrecking balls, and ambient rain.
-- **Calm Frosted-Glass UI:** Pre-blurred desktop launcher with subtle ambient motes, lazy-loaded toy modules, and a unified top-left pill HUD.
-- **Procedural Audio & Graphics:** Synthesized in-memory SFX (gunfire, glass cracks, rain ambience, thunder, sheep *baas*, explosions) with graceful fallback if audio is unavailable.
+- **10 Distinct Sandboxes:** Switch instantly between classic destruction, falling-sand chemistry, ragdoll physics, desktop pets, glitch shaders, ant swarms, wrecking balls, ambient rain, fireworks, and real-time fluid paint.
+- **Calm Pastel Frosted-Glass UI:** Pre-blurred desktop launcher with a soft twilight-aurora wash, drifting pastel bokeh motes, 2-column card grid, lazy-loaded toy modules, and a unified top-left pill HUD.
+- **Procedural Audio & Graphics:** Synthesized in-memory SFX (gunfire, glass cracks, rain ambience, thunder, sheep *baas*, explosions, firework whistles, fluid swoosh) with graceful fallback if audio is unavailable.
 - **Multi-Monitor Spanning:** Spans across your full virtual desktop by default, with a `--primary` flag to limit capture to your main monitor.
 - **Instant Snapshots (`F12`):** Save clean PNG screenshots of your creations straight to `Pictures/DesktopToys` (or `Desktop/DesktopToys`).
 
@@ -38,7 +40,7 @@
 
 ## Download & Play (No Python Required)
 
-Download the latest standalone binary from the **[Releases](https://github.com/ssarode1410/desktop-toys/releases/latest)** page:
+Download the latest standalone binary from **[itch.io](https://sshantanuss.itch.io/desktop-toys)** or the GitHub **[Releases](https://github.com/ssarode1410/desktop-toys/releases/latest)** page:
 
 ### Windows 11
 1. Download `DesktopToys-Windows.exe`.
@@ -107,6 +109,16 @@ A Verlet-physics steel chain and heavy iron ball that smashes loose `36×36` chu
 Calm ambient rain that splashes off your taskbar and open windows, paired with soft rain audio and distant thunder.
 - **Tools (`1`–`3`):** `1` Water Ripples, `2` Umbrella Dome, `3` Lightning
 - **Extras:** `Scroll` / `[` `]` rain intensity • `W` cycle wind • `D` cycle mood (Dusk / Night / Clear) • `E` toggle ledges • `C` show ledges.
+
+### 9. Desktop Fireworks
+Whistling shells, gravity spark trails, placeable ground fountains, and grand finales over a dimmable night sky.
+- **Tools ('1'–'5' / Scroll):** 1 Peony Burst, 2 Golden Willow, 3 Double Ring, 4 Crackle Strobe, 5 Place Fountain
+- **Extras:** Right-Click removes the nearest fountain (Tool 5) • SPACE triggers a grand finale • A toggles Auto-Show • D cycles sky dim (Night / Dusk / Clear).
+
+### 10. Desktop Fluid Paint
+Real-time 60 FPS Navier-Stokes neon smoke and swirling paint simulation in pure NumPy.
+- **Tools ('1'–'3')**: 1 Neon Smoke, 2 Swirl Push, 3 Vortex Emitter
+- **Extras:** Right-Click removes the nearest emitter (Tool 3) • Scroll / [ ] brush size • P cycles palette (Aurora / Sunset / Cyber / Pastel) • G toggles Glow / Paint blend • D cycles backdrop dim (Dark / Soft / Clear).
 
 ---
 
